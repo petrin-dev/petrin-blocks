@@ -1,0 +1,5 @@
+From Claude browser to your "eyes"
+
+"Petrin Blocks is a WordPress plugin that lets users create custom Gutenberg blocks through a CPT interface without build tools - they write PHP render code, CSS, and JavaScript directly in meta fields. When a block post is published, it auto-registers as a Gutenberg block with automatic CSS/JS scoping (prepending .pb-{slug} to selectors and wrapping JS to only run when the block exists). It includes optional syntax checking via php -l that auto-unpublishes blocks with fatal errors, though it ultimately allows arbitrary PHP execution for administrators who opt to use it. This is an MIT-licensed educational tool for teaching Gutenberg block development to hobbyists, with explicit "no warranty" disclaimers since users are executing their own code at their own risk."
+
+Evaluate our code and let me know if you have any suggestions for re-factoring? Given this purpose... is it good to go? I would not recommend doing this this way for enterprise websites... this is just to evangelize people to Gutenberg by making it useful for them.
